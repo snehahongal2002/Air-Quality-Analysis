@@ -1,0 +1,6 @@
+pollutant,unit,average,minimum,maximum,std_dev,range,coefficient_variation_pct,air_quality_category
+PM10,µg/m³,60,45,78,11.55,33,19.3,Moderate
+PM2.5,µg/m³,40.67,28,55,8.94,27,22,Unhealthy for Sensitive Groups
+NO2,µg/m³,24.07,18,31,4.38,13,18.2,Good
+O3,µg/m³,19.53,14,25,3.62,11,18.5,Good
+CO,mg/m³,0.77,0.6,1,0.14,0.4,17.9,Good

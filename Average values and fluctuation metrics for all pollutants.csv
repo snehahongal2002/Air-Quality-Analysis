@@ -1,0 +1,6 @@
+pollutant,average_value,std_deviation,range_fluctuation,min_value,max_value
+PM10,60,11.551,33,45,78
+PM2.5,40.667,8.942,27,28,55
+NO2,24.067,4.383,13,18,31
+O3,19.533,3.623,11,14,25
+CO,0.773,0.139,0.4,0.6,1
